@@ -35,9 +35,9 @@ Submitron is a dedicated student-teacher portal designed to streamline the proje
 
 ## Team Members:
 * Javeriya Jamadar (javeriyajamadar7@gmail.com)
-* Pranjali Sidral()
-* Shirisha Tumma()
-* Tejasvini Kale ()
+* Pranjali Sidral (pranjalisidral@gmail.com)
+* Shirisha Tumma (shirishatumma14@gmail.com)
+* Tejaswini Kale (tejaswinikale494@gmail.com)
 
 ---
 
