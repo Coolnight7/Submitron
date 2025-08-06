@@ -45,8 +45,10 @@ Submitron is a dedicated student-teacher portal designed to streamline the proje
 
 https://submitron7.web.app
 
+---
 ## Contact
+Hope you liked the Simple Mini Project , for any questions , modifications or feedback:
 
-Your Name - @your_twitter_handle - email@example.com
-
-Project Link: https://github.com/your_username/submitron
+* Name : Amina Subhedar
+* Email: aminasubhedar2022@gmail.com
+* Github: https://github.com/Coolnight7
